@@ -6,13 +6,13 @@ import 'package:msmcode/project_compact.dart';
 import 'package:msmcode/project_data.dart';
 import 'package:msmcode/project_screen.dart';
 import 'package:url_launcher/url_launcher.dart';
-import 'package:url_strategy/url_strategy.dart';
+import 'package:flutter_web_plugins/url_strategy.dart';
 
 import 'skill_compact.dart';
 
 void main() {
   if (kIsWeb) {
-    setPathUrlStrategy();
+    setUrlStrategy(PathUrlStrategy());
   }
   runApp(const MyApp());
 }
@@ -336,7 +336,7 @@ class MyHomePageState extends State<MyHomePage> {
                     borderRadius: BorderRadius.circular(12),
                     onTap: () {
                       launchUrl(
-                        Uri.parse('/assets/resume/MOHAMMAD SAEID MOHEBBI.pdf'),
+                        Uri.parse('/assets/resume/MOHAMMAD_SAEID_MOHEBBI.pdf'),
                       );
                     },
                     child: Padding(
@@ -358,7 +358,7 @@ class MyHomePageState extends State<MyHomePage> {
                   width: widthPix,
                   padding: const EdgeInsets.symmetric(horizontal: 10.0),
                   child: Text(
-                    "A passionate Full-Stack Developer with 5+ years experience in Web & Backend developement using Django and 4+ years experience in cross platform developement using Flutter, enjoy learning new techs to solve people's problems and create awesome products and make it a better world with the help of technology.",
+                    "A passionate Full-Stack Developer with 6+ years experience in Web & Backend developement using Django and 5+ years experience in cross platform developement using Flutter, enjoy learning new techs to solve people's problems and create awesome products and make it a better world with the help of technology.",
                     textAlign: TextAlign.center,
                     style: TextStyle(
                       height: 2,
@@ -456,7 +456,7 @@ class MyHomePageState extends State<MyHomePage> {
                   padding:
                       const EdgeInsets.symmetric(horizontal: 10, vertical: 3),
                   child: Text(
-                    'PROJECTS (12)',
+                    'PROJECTS (13)',
                     textAlign: TextAlign.center,
                     softWrap: false,
                     overflow: TextOverflow.visible,

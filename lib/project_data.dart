@@ -2,6 +2,49 @@ import 'package:msmcode/project_model.dart';
 
 var allProjects = [
   AppProject(
+    id: '0',
+    name: 'Dabars',
+    slug: 'dabars',
+    platforms: [
+      'Android',
+      'iOS',
+      'Web',
+    ],
+    iconPath: 'assets/images/projects/dabars_icon.png',
+    techs: {
+      'flutter': 'Flutter',
+      'djangorest': 'Django Rest Framework',
+      'postgres': 'PostgreSQL',
+    },
+    about: 'School Management Platform',
+    introduction: '''
+Dabars is an intelligent educational platform launched in 2025, streamlining communication and learning between schools, teachers, students, and parents. It offers role-specific tools such as assignment tracking, smart attendance, exam management, progress reports, and secure school-family communication, enabling efficient digital education and simplified school management.
+''',
+    start: '02/2025',
+    end: 'Present',
+    imageList: [
+      'assets/images/projects/dabars/1.jpg',
+      'assets/images/projects/dabars/2.jpg',
+      'assets/images/projects/dabars/3.jpg',
+      'assets/images/projects/dabars/4.jpg',
+      'assets/images/projects/dabars/5.jpg',
+      'assets/images/projects/dabars/6.jpg',
+      'assets/images/projects/dabars/7.jpg',
+    ],
+    download: [
+      {
+        'slug': 'pwa',
+        'name': 'PWA',
+        'link': 'https://app.dabars.com/',
+      },
+      {
+        'slug': 'anardooni',
+        'name': 'Anardooni',
+        'link': 'https://anardoni.com/ios/app/compishraneshdabars',
+      },
+    ],
+  ),
+  AppProject(
     id: '1',
     name: 'Vibonet',
     slug: 'vibonet',
@@ -23,7 +66,7 @@ Explore new friends, make connections, chat with them and have a good time.
 Android & IOS app base on Flutter & Django & Azure cloud.
 ''',
     start: '09/2023',
-    end: 'Present',
+    end: '01/2025',
     imageList: [
       'assets/images/projects/vibonet/1.jpg',
       'assets/images/projects/vibonet/2.jpg',
