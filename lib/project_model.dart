@@ -1,21 +1,6 @@
-class AppProject {
-  AppProject.fromMap(Map<String, dynamic> newItem)
-      : id = newItem['id'],
-        name = newItem['name'],
-        slug = newItem['slug'],
-        platforms = newItem['platforms'],
-        iconPath = newItem['iconPath'],
-        imageList =
-            (newItem['imageList'] as List).map((e) => e as String).toList(),
-        download = (newItem['download'] as List)
-            .map((e) => e as Map<String, String>)
-            .toList(),
-        techs = newItem['techs'],
-        about = newItem['about'],
-        introduction = newItem['introduction'],
-        start = newItem['start'],
-        end = newItem['end'];
+import 'project_localizations.dart';
 
+class AppProject {
   AppProject({
     required this.id,
     required this.name,
@@ -27,37 +12,44 @@ class AppProject {
     required this.techs,
     required this.about,
     required this.introduction,
-    required this.start,
-    required this.end,
+    this.start = '',
+    this.end = '',
   });
 
-  String id;
-  String name;
-  String slug;
-  List<String> platforms;
-  String iconPath;
-  List<String> imageList;
-  List<Map<String, String>> download;
-  Map<String, String> techs;
-  String about;
-  String introduction;
-  String start;
-  String end;
+  factory AppProject.fromMap(Map<String, dynamic> map) => AppProject(
+        id: map['id']?.toString() ?? '',
+        name: map['name']?.toString() ?? '',
+        slug: map['slug']?.toString() ?? '',
+        platforms: List<String>.from(map['platforms'] ?? const []),
+        iconPath: map['iconPath']?.toString() ?? '',
+        imageList: List<String>.from(map['imageList'] ?? const []),
+        download: (map['download'] as List? ?? const [])
+            .map((e) => Map<String, String>.from(e as Map))
+            .toList(),
+        techs: Map<String, String>.from(map['techs'] ?? const {}),
+        about: map['about']?.toString() ?? '',
+        introduction: map['introduction']?.toString() ?? '',
+        start: map['start']?.toString() ?? '',
+        end: map['end']?.toString() ?? '',
+      );
 
-  Map<String, dynamic> toMap() {
-    return {
-      'id': id,
-      'name': name,
-      'slug': slug,
-      'platforms': platforms,
-      'iconPath': iconPath,
-      'imageList': imageList,
-      'download': download,
-      'techs': techs,
-      'about': about,
-      'introduction': introduction,
-      'start': start,
-      'end': end,
-    };
-  }
+  final String id, name, slug, iconPath, about, introduction, start, end;
+  final List<String> platforms, imageList;
+  final List<Map<String, String>> download;
+  final Map<String, String> techs;
+
+  /// Returns translated editorial content, falling back to English if a key is missing.
+  String aboutFor(String languageCode) => _localized(languageCode, 'about', about);
+  String introductionFor(String languageCode) => _localized(languageCode, 'introduction', introduction);
+
+  String _localized(String languageCode, String field, String fallback) =>
+      projectLocalizations[slug]?[languageCode]?[field] ??
+      projectLocalizations[slug]?['en']?[field] ?? fallback;
+
+  Map<String, dynamic> toMap() => {
+        'id': id, 'name': name, 'slug': slug, 'platforms': platforms,
+        'iconPath': iconPath, 'imageList': imageList, 'download': download,
+        'techs': techs, 'about': about, 'introduction': introduction,
+        'start': start, 'end': end,
+      };
 }

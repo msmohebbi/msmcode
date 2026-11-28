@@ -1,4 +1,4 @@
-import 'package:msmcode/project_model.dart';
+import 'project_model.dart';
 
 var allProjects = [
   AppProject(
@@ -580,3 +580,4 @@ We are committed to helping everyone in the world find their path to success qui
     ],
   ),
 ];
+
