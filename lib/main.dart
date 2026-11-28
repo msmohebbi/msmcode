@@ -358,7 +358,7 @@ class MyHomePageState extends State<MyHomePage> {
                   width: widthPix,
                   padding: const EdgeInsets.symmetric(horizontal: 10.0),
                   child: Text(
-                    "A passionate Full-Stack Developer with 6+ years experience in Web & Backend developement using Django and 5+ years experience in cross platform developement using Flutter, enjoy learning new techs to solve people's problems and create awesome products and make it a better world with the help of technology.",
+                    "A passionate Full-Stack Developer with 7+ years experience in Web & Backend developement using Django and 6+ years experience in cross platform developement using Flutter, enjoy learning new techs to solve people's problems and create awesome products and make it a better world with the help of technology.",
                     textAlign: TextAlign.center,
                     style: TextStyle(
                       height: 2,
