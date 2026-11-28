@@ -35,7 +35,7 @@ Dabars is an intelligent educational platform launched in 2025, streamlining com
       {
         'slug': 'pwa',
         'name': 'PWA',
-        'link': 'https://app.dabars.com/',
+        'link': 'https://app.dabars.ir/',
       },
       {
         'slug': 'anardooni',
