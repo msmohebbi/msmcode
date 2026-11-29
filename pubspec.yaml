@@ -41,6 +41,8 @@ dependencies:
   cupertino_icons: ^2.0.0
   flutter_web_plugins:
     sdk: flutter
+  go_router: ^18.1.4
+  web: ^1.1.2
 
 
 dev_dependencies:

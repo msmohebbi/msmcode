@@ -64,6 +64,45 @@ const Map<AppLanguage, Map<String, String>> _translations = {
     'no_image': 'Project preview',
     'period': 'Timeline',
     'role_note': 'Full-stack Web & App Developer',
+    'cta_hire': 'Hire me',
+    'view_work': 'View my work',
+    'nav_why': 'Why me',
+    'nav_journey': 'Journey',
+    'what1_d':
+        'I own features from requirements and UI to API, deployment and monitoring: fewer hand-offs, faster delivery.',
+    'what2_d':
+        'Clean REST APIs with Django REST Framework and FastAPI, solid PostgreSQL schemas, Redis caching and Celery background jobs.',
+    'what3_d':
+        'One Flutter codebase for Android, iOS and web, with the polish users expect from native apps.',
+    'what4_d':
+        'Docker, NGINX and cloud setups on AWS and Azure that are repeatable, secure and fast.',
+    'journey': 'Career journey',
+    'journey_sub': 'Products I built and shipped, newest first.',
+    'sk_mobile': 'Mobile & cross-platform',
+    'sk_backend': 'Backend & APIs',
+    'sk_data': 'Data & caching',
+    'sk_cloud': 'Cloud & DevOps',
+    'filter_all': 'All',
+    'filter_mobile': 'Mobile apps',
+    'filter_web': 'Web',
+    'contact_sub':
+        'Open to full-time, contract and remote roles worldwide, including relocation.',
+    'copy_email': 'Copy email',
+    'copied': 'Email copied',
+    'open_to': 'Open to',
+    'open_to_v': 'Relocation · Remote · Full-time & contract',
+    'focus': 'Focus',
+    'focus_v': 'Flutter · Django · Cloud',
+    'skip': 'Skip to content',
+    'next_project': 'Next project',
+    'theme': 'Toggle theme',
+    'store_label': 'Apps on stores',
+    'testimonials': 'What people say',
+    'seo_title':
+        'Mohammad Saeid Mohebbi | Full-Stack Software Engineer (Flutter & Django)',
+    'seo_desc':
+        'Full-stack software engineer with 7+ years in Django backends and 6+ years building Flutter apps. 13+ shipped products. Open to remote and relocation roles worldwide.',
+    'years_word': 'years',
   },
   AppLanguage.fa: {
     'role': 'مهندس نرم‌افزار فول‌استک',
@@ -108,6 +147,44 @@ const Map<AppLanguage, Map<String, String>> _translations = {
     'no_image': 'پیش‌نمایش پروژه',
     'period': 'بازه زمانی',
     'role_note': 'توسعه‌دهنده وب و اپلیکیشن فول‌استک',
+    'cta_hire': 'استخدام من',
+    'view_work': 'مشاهده نمونه‌کارها',
+    'nav_why': 'چرا من',
+    'nav_journey': 'مسیر حرفه‌ای',
+    'what1_d':
+        'مسئولیت قابلیت‌ها را از نیازمندی و رابط کاربری تا API، استقرار و پایش بر عهده می‌گیرم؛ تحویل سریع‌تر با هماهنگی کمتر.',
+    'what2_d':
+        'APIهای REST تمیز با Django REST Framework و FastAPI، طراحی دقیق پایگاه‌داده PostgreSQL، کش Redis و کارهای پس‌زمینه با Celery.',
+    'what3_d':
+        'یک کدبیس Flutter برای اندروید، iOS و وب، با کیفیتی که از اپلیکیشن‌های بومی انتظار می‌رود.',
+    'what4_d':
+        'استقرار تکرارپذیر، امن و سریع با Docker، NGINX و سرویس‌های ابری AWS و Azure.',
+    'journey': 'مسیر حرفه‌ای',
+    'journey_sub': 'محصولاتی که ساخته و منتشر کرده‌ام، از جدیدترین.',
+    'sk_mobile': 'موبایل و چندسکویی',
+    'sk_backend': 'بک‌اند و API',
+    'sk_data': 'داده و کش',
+    'sk_cloud': 'ابر و دواپس',
+    'filter_all': 'همه',
+    'filter_mobile': 'اپلیکیشن موبایل',
+    'filter_web': 'وب',
+    'contact_sub':
+        'آماده همکاری تمام‌وقت، پروژه‌ای و دورکاری در سراسر جهان، از جمله مهاجرت کاری.',
+    'copy_email': 'کپی ایمیل',
+    'copied': 'ایمیل کپی شد',
+    'open_to': 'آماده برای',
+    'open_to_v': 'مهاجرت کاری · دورکاری · تمام‌وقت و پروژه‌ای',
+    'focus': 'تمرکز',
+    'focus_v': 'Flutter · Django · ابر',
+    'skip': 'پرش به محتوا',
+    'next_project': 'پروژه بعدی',
+    'theme': 'تغییر پوسته',
+    'store_label': 'اپ منتشرشده در فروشگاه‌ها',
+    'testimonials': 'نظر همکاران',
+    'seo_title': 'محمد سعید محبی | مهندس نرم‌افزار فول‌استک (Flutter و Django)',
+    'seo_desc':
+        'مهندس نرم‌افزار فول‌استک با بیش از ۷ سال تجربه بک‌اند Django و بیش از ۶ سال توسعه Flutter. بیش از ۱۳ محصول منتشرشده. آماده همکاری دورکاری و مهاجرت کاری.',
+    'years_word': 'سال',
   },
   AppLanguage.ar: {
     'role': 'مهندس برمجيات متكامل',
@@ -152,6 +229,45 @@ const Map<AppLanguage, Map<String, String>> _translations = {
     'no_image': 'معاينة المشروع',
     'period': 'الفترة',
     'role_note': 'مطور ويب وتطبيقات متكامل',
+    'cta_hire': 'وظّفني',
+    'view_work': 'شاهد أعمالي',
+    'nav_why': 'لماذا أنا',
+    'nav_journey': 'المسيرة',
+    'what1_d':
+        'أتولى الميزات من المتطلبات والواجهة حتى API والنشر والمراقبة، فتقل التسليمات الوسيطة ويتسارع الإنجاز.',
+    'what2_d':
+        'واجهات REST نظيفة باستخدام Django REST Framework وFastAPI، ومخططات PostgreSQL متينة، وتخزين مؤقت بـ Redis ومهام خلفية بـ Celery.',
+    'what3_d':
+        'قاعدة شيفرة Flutter واحدة لأنظمة Android وiOS والويب، بجودة تضاهي التطبيقات الأصلية.',
+    'what4_d':
+        'إعدادات Docker وNGINX والسحابة (AWS وAzure) قابلة للتكرار وآمنة وسريعة.',
+    'journey': 'المسيرة المهنية',
+    'journey_sub': 'منتجات بنيتها وأطلقتها، من الأحدث إلى الأقدم.',
+    'sk_mobile': 'الجوّال والمنصات المتعددة',
+    'sk_backend': 'الخلفية وواجهات API',
+    'sk_data': 'البيانات والتخزين المؤقت',
+    'sk_cloud': 'السحابة وDevOps',
+    'filter_all': 'الكل',
+    'filter_mobile': 'تطبيقات الجوّال',
+    'filter_web': 'الويب',
+    'contact_sub':
+        'منفتح على الوظائف بدوام كامل والعقود والعمل عن بُعد حول العالم، بما في ذلك الانتقال.',
+    'copy_email': 'نسخ البريد',
+    'copied': 'تم نسخ البريد',
+    'open_to': 'منفتح على',
+    'open_to_v': 'الانتقال · عن بُعد · دوام كامل وعقود',
+    'focus': 'التركيز',
+    'focus_v': 'Flutter · Django · السحابة',
+    'skip': 'تخطَّ إلى المحتوى',
+    'next_project': 'المشروع التالي',
+    'theme': 'تبديل المظهر',
+    'store_label': 'تطبيقات على المتاجر',
+    'testimonials': 'آراء الناس',
+    'seo_title':
+        'Mohammad Saeid Mohebbi | مهندس برمجيات متكامل (Flutter وDjango)',
+    'seo_desc':
+        'مهندس برمجيات متكامل بخبرة تتجاوز 7 سنوات في Django وأكثر من 6 سنوات في Flutter. أكثر من 13 منتجاً أُطلق. منفتح على العمل عن بُعد والانتقال.',
+    'years_word': 'سنوات',
   },
   AppLanguage.es: {
     'role': 'Ingeniero de software full-stack',
@@ -197,6 +313,46 @@ const Map<AppLanguage, Map<String, String>> _translations = {
     'no_image': 'Vista previa',
     'period': 'Periodo',
     'role_note': 'Desarrollador web y de aplicaciones full-stack',
+    'cta_hire': 'Contrátame',
+    'view_work': 'Ver mi trabajo',
+    'nav_why': 'Por qué yo',
+    'nav_journey': 'Trayectoria',
+    'what1_d':
+        'Me encargo de cada funcionalidad, desde los requisitos y la interfaz hasta la API, el despliegue y la monitorización: menos traspasos, entregas más rápidas.',
+    'what2_d':
+        'APIs REST limpias con Django REST Framework y FastAPI, esquemas sólidos en PostgreSQL, caché con Redis y tareas en segundo plano con Celery.',
+    'what3_d':
+        'Un único código Flutter para Android, iOS y web, con el acabado que se espera de una app nativa.',
+    'what4_d':
+        'Configuraciones con Docker, NGINX y la nube (AWS y Azure) repetibles, seguras y rápidas.',
+    'journey': 'Trayectoria profesional',
+    'journey_sub':
+        'Productos que he creado y lanzado, del más reciente al más antiguo.',
+    'sk_mobile': 'Móvil y multiplataforma',
+    'sk_backend': 'Backend y APIs',
+    'sk_data': 'Datos y caché',
+    'sk_cloud': 'Nube y DevOps',
+    'filter_all': 'Todos',
+    'filter_mobile': 'Apps móviles',
+    'filter_web': 'Web',
+    'contact_sub':
+        'Abierto a puestos a tiempo completo, por contrato y remotos en todo el mundo, incluida la reubicación.',
+    'copy_email': 'Copiar correo',
+    'copied': 'Correo copiado',
+    'open_to': 'Abierto a',
+    'open_to_v': 'Reubicación · Remoto · Jornada completa y contrato',
+    'focus': 'Enfoque',
+    'focus_v': 'Flutter · Django · Nube',
+    'skip': 'Saltar al contenido',
+    'next_project': 'Siguiente proyecto',
+    'theme': 'Cambiar tema',
+    'store_label': 'Apps en tiendas',
+    'testimonials': 'Lo que dicen de mí',
+    'seo_title':
+        'Mohammad Saeid Mohebbi | Ingeniero de software full-stack (Flutter y Django)',
+    'seo_desc':
+        'Ingeniero de software full-stack con más de 7 años en backends Django y más de 6 años creando apps Flutter. Más de 13 productos lanzados. Abierto a puestos remotos y reubicación.',
+    'years_word': 'años',
   },
   AppLanguage.de: {
     'role': 'Full-Stack-Softwareentwickler',
@@ -242,6 +398,46 @@ const Map<AppLanguage, Map<String, String>> _translations = {
     'no_image': 'Projektvorschau',
     'period': 'Zeitraum',
     'role_note': 'Full-Stack-Web- und App-Entwickler',
+    'cta_hire': 'Jetzt einstellen',
+    'view_work': 'Meine Arbeiten ansehen',
+    'nav_why': 'Warum ich',
+    'nav_journey': 'Werdegang',
+    'what1_d':
+        'Ich verantworte Features von den Anforderungen und der Oberfläche bis zu API, Deployment und Monitoring: weniger Übergaben, schnellere Lieferung.',
+    'what2_d':
+        'Saubere REST-APIs mit Django REST Framework und FastAPI, solide PostgreSQL-Schemata, Redis-Caching und Celery-Hintergrundjobs.',
+    'what3_d':
+        'Eine Flutter-Codebasis für Android, iOS und Web, mit der Qualität, die Nutzer von nativen Apps erwarten.',
+    'what4_d':
+        'Wiederholbare, sichere und schnelle Setups mit Docker, NGINX und Cloud-Diensten (AWS, Azure).',
+    'journey': 'Beruflicher Werdegang',
+    'journey_sub':
+        'Produkte, die ich gebaut und veröffentlicht habe, neueste zuerst.',
+    'sk_mobile': 'Mobile & plattformübergreifend',
+    'sk_backend': 'Backend & APIs',
+    'sk_data': 'Daten & Caching',
+    'sk_cloud': 'Cloud & DevOps',
+    'filter_all': 'Alle',
+    'filter_mobile': 'Mobile Apps',
+    'filter_web': 'Web',
+    'contact_sub':
+        'Offen für Vollzeit-, Vertrags- und Remote-Stellen weltweit, auch mit Umzug.',
+    'copy_email': 'E-Mail kopieren',
+    'copied': 'E-Mail kopiert',
+    'open_to': 'Offen für',
+    'open_to_v': 'Umzug · Remote · Vollzeit & Vertrag',
+    'focus': 'Schwerpunkt',
+    'focus_v': 'Flutter · Django · Cloud',
+    'skip': 'Zum Inhalt springen',
+    'next_project': 'Nächstes Projekt',
+    'theme': 'Design wechseln',
+    'store_label': 'Apps in den Stores',
+    'testimonials': 'Stimmen',
+    'seo_title':
+        'Mohammad Saeid Mohebbi | Full-Stack-Softwareentwickler (Flutter & Django)',
+    'seo_desc':
+        'Full-Stack-Entwickler mit über 7 Jahren Django-Backend- und 6 Jahren Flutter-Erfahrung. Über 13 veröffentlichte Produkte. Offen für Remote-Stellen und Umzug weltweit.',
+    'years_word': 'Jahre',
   },
   AppLanguage.ru: {
     'role': 'Full-stack разработчик',
@@ -286,6 +482,45 @@ const Map<AppLanguage, Map<String, String>> _translations = {
     'no_image': 'Предпросмотр проекта',
     'period': 'Период',
     'role_note': 'Full-stack веб- и мобильный разработчик',
+    'cta_hire': 'Нанять меня',
+    'view_work': 'Смотреть работы',
+    'nav_why': 'Почему я',
+    'nav_journey': 'Путь',
+    'what1_d':
+        'Беру на себя функциональность от требований и интерфейса до API, развёртывания и мониторинга: меньше передач задач, быстрее результат.',
+    'what2_d':
+        'Чистые REST API на Django REST Framework и FastAPI, продуманные схемы PostgreSQL, кэш Redis и фоновые задачи Celery.',
+    'what3_d':
+        'Одна кодовая база Flutter для Android, iOS и веб с качеством, которого ждут от нативных приложений.',
+    'what4_d':
+        'Воспроизводимые, безопасные и быстрые окружения на Docker, NGINX и в облаке (AWS, Azure).',
+    'journey': 'Карьерный путь',
+    'journey_sub': 'Продукты, которые я создал и запустил, от новых к старым.',
+    'sk_mobile': 'Мобильная и кроссплатформенная разработка',
+    'sk_backend': 'Backend и API',
+    'sk_data': 'Данные и кэширование',
+    'sk_cloud': 'Облако и DevOps',
+    'filter_all': 'Все',
+    'filter_mobile': 'Мобильные приложения',
+    'filter_web': 'Веб',
+    'contact_sub':
+        'Открыт к предложениям на полную занятость, по контракту и удалённо по всему миру, включая релокацию.',
+    'copy_email': 'Копировать почту',
+    'copied': 'Почта скопирована',
+    'open_to': 'Открыт к',
+    'open_to_v': 'Релокация · Удалённо · Полная занятость и контракт',
+    'focus': 'Фокус',
+    'focus_v': 'Flutter · Django · Облако',
+    'skip': 'Перейти к содержимому',
+    'next_project': 'Следующий проект',
+    'theme': 'Сменить тему',
+    'store_label': 'Приложений в магазинах',
+    'testimonials': 'Отзывы',
+    'seo_title':
+        'Mohammad Saeid Mohebbi | Full-stack разработчик (Flutter и Django)',
+    'seo_desc':
+        'Full-stack разработчик: 7+ лет в backend на Django и 6+ лет во Flutter. Более 13 запущенных продуктов. Открыт к удалённой работе и релокации.',
+    'years_word': 'лет',
   },
   AppLanguage.zh: {
     'role': '全栈软件工程师',
@@ -330,6 +565,40 @@ const Map<AppLanguage, Map<String, String>> _translations = {
     'no_image': '项目预览',
     'period': '项目时间',
     'role_note': '全栈网站与应用开发者',
+    'cta_hire': '聘用我',
+    'view_work': '查看作品',
+    'nav_why': '为何选我',
+    'nav_journey': '职业历程',
+    'what1_d': '从需求、界面到 API、部署和监控，我独立负责完整功能：减少交接，更快交付。',
+    'what2_d':
+        '使用 Django REST Framework 和 FastAPI 设计清晰的 REST API，搭配扎实的 PostgreSQL 结构、Redis 缓存和 Celery 后台任务。',
+    'what3_d': '一套 Flutter 代码覆盖 Android、iOS 和 Web，体验媲美原生应用。',
+    'what4_d': '基于 Docker、NGINX 以及 AWS 与 Azure 的部署方案，可复现、安全且高效。',
+    'journey': '职业历程',
+    'journey_sub': '我构建并发布的产品，按时间由新到旧。',
+    'sk_mobile': '移动端与跨平台',
+    'sk_backend': '后端与 API',
+    'sk_data': '数据与缓存',
+    'sk_cloud': '云与 DevOps',
+    'filter_all': '全部',
+    'filter_mobile': '移动应用',
+    'filter_web': '网站',
+    'contact_sub': '欢迎全职、合同和远程岗位机会，全球范围，可接受迁居。',
+    'copy_email': '复制邮箱',
+    'copied': '邮箱已复制',
+    'open_to': '求职意向',
+    'open_to_v': '可迁居 · 远程 · 全职与合同',
+    'focus': '专长',
+    'focus_v': 'Flutter · Django · 云',
+    'skip': '跳到正文',
+    'next_project': '下一个项目',
+    'theme': '切换主题',
+    'store_label': '上架应用商店的应用',
+    'testimonials': '同事评价',
+    'seo_title': 'Mohammad Saeid Mohebbi | 全栈软件工程师（Flutter 与 Django）',
+    'seo_desc':
+        '全栈软件工程师，7 年以上 Django 后端和 6 年以上 Flutter 开发经验，已交付 13 个以上产品。欢迎远程及迁居岗位。',
+    'years_word': '年',
   },
 };
 
@@ -342,4 +611,32 @@ class AppStrings {
       _translations[AppLanguage.en]![key] ??
       key;
   bool get isRtl => language == AppLanguage.fa || language == AppLanguage.ar;
+
+  String get htmlLang => language.name;
+
+  /// URL prefix for this language ("" for English).
+  String get pathPrefix =>
+      language == AppLanguage.en ? '' : '/${language.name}';
+
+  /// Converts 0-9 to Persian / Arabic-Indic digits when needed.
+  String digits(Object value) {
+    final s = value.toString();
+    const fa = '۰۱۲۳۴۵۶۷۸۹';
+    const ar = '٠١٢٣٤٥٦٧٨٩';
+    final table = language == AppLanguage.fa
+        ? fa
+        : language == AppLanguage.ar
+            ? ar
+            : null;
+    if (table == null) return s;
+    return s.replaceAllMapped(
+        RegExp(r'[0-9]'), (m) => table[int.parse(m.group(0)!)]);
+  }
+}
+
+AppLanguage? languageFromCode(String? code) {
+  for (final l in AppLanguage.values) {
+    if (l.name == code) return l;
+  }
+  return null;
 }

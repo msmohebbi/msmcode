@@ -39,17 +39,50 @@ class AppProject {
   final Map<String, String> techs;
 
   /// Returns translated editorial content, falling back to English if a key is missing.
-  String aboutFor(String languageCode) => _localized(languageCode, 'about', about);
-  String introductionFor(String languageCode) => _localized(languageCode, 'introduction', introduction);
+  String aboutFor(String languageCode) =>
+      _localized(languageCode, 'about', about);
+  String introductionFor(String languageCode) =>
+      _localized(languageCode, 'introduction', introduction);
 
   String _localized(String languageCode, String field, String fallback) =>
       projectLocalizations[slug]?[languageCode]?[field] ??
-      projectLocalizations[slug]?['en']?[field] ?? fallback;
+      projectLocalizations[slug]?['en']?[field] ??
+      fallback;
+
+  // ---- helpers used by the redesigned UI -------------------------------
+
+  bool get hasMobile =>
+      platforms.contains('Android') || platforms.contains('iOS');
+  bool get hasWeb => platforms.contains('Web');
+
+  /// True when the app is published on Google Play or the App Store.
+  bool get onOfficialStores =>
+      download.any((d) => d['slug'] == 'googleplay' || d['slug'] == 'appstore');
+
+  bool get isOngoing => end.isEmpty || end.toLowerCase() == 'present';
+
+  /// "MM/YYYY" -> sortable int (YYYYMM). Missing -> 0.
+  int get startKey => _key(start);
+  int get endKey => isOngoing ? 999999 : _key(end);
+
+  static int _key(String v) {
+    final m = RegExp(r'^(\d{1,2})/(\d{4})$').firstMatch(v.trim());
+    if (m == null) return 0;
+    return int.parse(m.group(2)!) * 100 + int.parse(m.group(1)!);
+  }
 
   Map<String, dynamic> toMap() => {
-        'id': id, 'name': name, 'slug': slug, 'platforms': platforms,
-        'iconPath': iconPath, 'imageList': imageList, 'download': download,
-        'techs': techs, 'about': about, 'introduction': introduction,
-        'start': start, 'end': end,
+        'id': id,
+        'name': name,
+        'slug': slug,
+        'platforms': platforms,
+        'iconPath': iconPath,
+        'imageList': imageList,
+        'download': download,
+        'techs': techs,
+        'about': about,
+        'introduction': introduction,
+        'start': start,
+        'end': end,
       };
 }
