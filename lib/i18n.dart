@@ -103,6 +103,8 @@ const Map<AppLanguage, Map<String, String>> _translations = {
     'seo_desc':
         'Full-stack software engineer with 7+ years in Django backends and 6+ years building Flutter apps. 13+ shipped products. Open to remote and relocation roles worldwide.',
     'years_word': 'years',
+    'suggest_text': 'This site is also available in English.',
+    'suggest_switch': 'Switch',
   },
   AppLanguage.fa: {
     'role': 'توسعه دهنده نرم‌افزار فول‌استک',
@@ -185,6 +187,8 @@ const Map<AppLanguage, Map<String, String>> _translations = {
     'seo_desc':
         'مهندس نرم‌افزار فول‌استک با بیش از ۷ سال تجربه بک‌اند Django و بیش از ۶ سال توسعه Flutter. بیش از ۱۳ محصول منتشرشده. آماده همکاری دورکاری و مهاجرت کاری.',
     'years_word': 'سال',
+    'suggest_text': 'این سایت به فارسی هم موجود است.',
+    'suggest_switch': 'تغییر زبان',
   },
   AppLanguage.ar: {
     'role': 'مهندس برمجيات متكامل',
@@ -268,6 +272,8 @@ const Map<AppLanguage, Map<String, String>> _translations = {
     'seo_desc':
         'مهندس برمجيات متكامل بخبرة تتجاوز 7 سنوات في Django وأكثر من 6 سنوات في Flutter. أكثر من 13 منتجاً أُطلق. منفتح على العمل عن بُعد والانتقال.',
     'years_word': 'سنوات',
+    'suggest_text': 'هذا الموقع متاح أيضاً بالعربية.',
+    'suggest_switch': 'تبديل',
   },
   AppLanguage.es: {
     'role': 'Ingeniero de software full-stack',
@@ -353,6 +359,8 @@ const Map<AppLanguage, Map<String, String>> _translations = {
     'seo_desc':
         'Ingeniero de software full-stack con más de 7 años en backends Django y más de 6 años creando apps Flutter. Más de 13 productos lanzados. Abierto a puestos remotos y reubicación.',
     'years_word': 'años',
+    'suggest_text': 'Este sitio también está disponible en español.',
+    'suggest_switch': 'Cambiar',
   },
   AppLanguage.de: {
     'role': 'Full-Stack-Softwareentwickler',
@@ -438,6 +446,8 @@ const Map<AppLanguage, Map<String, String>> _translations = {
     'seo_desc':
         'Full-Stack-Entwickler mit über 7 Jahren Django-Backend- und 6 Jahren Flutter-Erfahrung. Über 13 veröffentlichte Produkte. Offen für Remote-Stellen und Umzug weltweit.',
     'years_word': 'Jahre',
+    'suggest_text': 'Diese Seite gibt es auch auf Deutsch.',
+    'suggest_switch': 'Wechseln',
   },
   AppLanguage.ru: {
     'role': 'Full-stack разработчик',
@@ -521,6 +531,8 @@ const Map<AppLanguage, Map<String, String>> _translations = {
     'seo_desc':
         'Full-stack разработчик: 7+ лет в backend на Django и 6+ лет во Flutter. Более 13 запущенных продуктов. Открыт к удалённой работе и релокации.',
     'years_word': 'лет',
+    'suggest_text': 'Этот сайт доступен и на русском языке.',
+    'suggest_switch': 'Переключить',
   },
   AppLanguage.zh: {
     'role': '全栈软件工程师',
@@ -599,6 +611,8 @@ const Map<AppLanguage, Map<String, String>> _translations = {
     'seo_desc':
         '全栈软件工程师，7 年以上 Django 后端和 6 年以上 Flutter 开发经验，已交付 13 个以上产品。欢迎远程及迁居岗位。',
     'years_word': '年',
+    'suggest_text': '本网站也提供中文版本。',
+    'suggest_switch': '切换',
   },
 };
 

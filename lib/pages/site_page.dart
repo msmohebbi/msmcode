@@ -18,7 +18,8 @@ class SitePage extends StatelessWidget {
         textDirection: s.isRtl ? TextDirection.rtl : TextDirection.ltr,
         child: MediaQuery(
           data: MediaQuery.of(context).copyWith(
-            textScaler: TextScaler.linear(lang == AppLanguage.fa ? 0.95 : 1),
+            textScaler: TextScaler.linear(
+                lang == AppLanguage.fa || lang == AppLanguage.ar ? 0.9 : 1),
           ),
           child: DefaultTextStyle.merge(
             style: const TextStyle(height: 1.3),

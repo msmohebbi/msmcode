@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import '../core/app_state.dart';
 import '../core/config.dart';
+import '../core/lang_detect.dart';
 import '../core/seo.dart';
 import '../core/theme.dart';
 import '../core/url_helpers.dart';
@@ -13,6 +14,7 @@ import '../sections/hero.dart';
 import '../sections/nav_bar.dart';
 import '../sections/projects.dart';
 import '../widgets/common.dart';
+import '../widgets/lang_banner.dart';
 import 'site_page.dart';
 
 class HomePage extends StatefulWidget {
@@ -33,16 +35,25 @@ class _HomePageState extends State<HomePage> {
 
   AppStrings get s => AppStrings(widget.lang);
 
+  static const _dismissKey = 'lang_banner_dismissed';
+  AppLanguage? _suggested;
+
   @override
   void initState() {
     super.initState();
+    if (widget.lang == AppLanguage.en && storageGet(_dismissKey) != '1') {
+      _suggested = detectSuggestedLanguage();
+    }
     _applySeo();
   }
 
   @override
   void didUpdateWidget(covariant HomePage old) {
     super.didUpdateWidget(old);
-    if (old.lang != widget.lang) _applySeo();
+    if (old.lang != widget.lang) {
+      _suggested = null;
+      _applySeo();
+    }
   }
 
   @override
@@ -145,6 +156,23 @@ class _HomePageState extends State<HomePage> {
                   ]),
                 ),
               ),
+              if (_suggested != null)
+                Positioned(
+                  top: 80,
+                  left: 16,
+                  right: 16,
+                  child: LangBanner(
+                    suggested: _suggested!,
+                    onSwitch: () {
+                      storageSet(_dismissKey, '1');
+                      context.go(pathFor(_suggested!));
+                    },
+                    onDismiss: () {
+                      storageSet(_dismissKey, '1');
+                      setState(() => _suggested = null);
+                    },
+                  ),
+                ),
               Positioned(
                 top: 0,
                 left: 0,

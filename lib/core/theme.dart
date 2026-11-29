@@ -80,8 +80,9 @@ ThemeData buildTheme(Brightness brightness, AppLanguage lang) {
     hoverColor: Colors.transparent,
   );
   final tt = base.textTheme.apply(
-    bodyColor: p.text,
-    displayColor: p.text,
-  );
+      bodyColor: p.text,
+      displayColor: p.text,
+      fontFamily:
+          lang == AppLanguage.fa || lang == AppLanguage.ar ? 'IRANSans' : null);
   return base.copyWith(textTheme: tt, primaryTextTheme: tt);
 }

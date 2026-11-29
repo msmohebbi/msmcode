@@ -76,3 +76,17 @@ void _link(String rel, String href) {
   }
   el.setAttribute('href', href);
 }
+
+String? storageGet(String key) {
+  try {
+    return web.window.localStorage.getItem(key);
+  } catch (_) {
+    return null;
+  }
+}
+
+void storageSet(String key, String value) {
+  try {
+    web.window.localStorage.setItem(key, value);
+  } catch (_) {}
+}

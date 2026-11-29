@@ -10,3 +10,6 @@ void updateSeo({
 }) {}
 
 void removeSplash() {}
+
+String? storageGet(String key) => null;
+void storageSet(String key, String value) {}
