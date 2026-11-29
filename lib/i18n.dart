@@ -105,7 +105,7 @@ const Map<AppLanguage, Map<String, String>> _translations = {
     'years_word': 'years',
   },
   AppLanguage.fa: {
-    'role': 'مهندس نرم‌افزار فول‌استک',
+    'role': 'توسعه دهنده نرم‌افزار فول‌استک',
     'available': 'آماده همکاری بین‌المللی',
     'intro': 'محصولات دیجیتال قابل‌اعتماد را از ایده تا انتشار می‌سازم.',
     'summary':
@@ -175,7 +175,7 @@ const Map<AppLanguage, Map<String, String>> _translations = {
     'open_to': 'آماده برای',
     'open_to_v': 'مهاجرت کاری · دورکاری · تمام‌وقت و پروژه‌ای',
     'focus': 'تمرکز',
-    'focus_v': 'Flutter · Django · ابر',
+    'focus_v': 'Flutter · Django · توسعه ابری',
     'skip': 'پرش به محتوا',
     'next_project': 'پروژه بعدی',
     'theme': 'تغییر پوسته',

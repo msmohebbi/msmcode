@@ -109,63 +109,66 @@ class _HomePageState extends State<HomePage> {
         final p = Palette.of(context);
         return Scaffold(
           backgroundColor: p.bg,
-          body: Stack(children: [
-            SelectionArea(
-              child: SingleChildScrollView(
-                controller: _scroll,
-                child: Column(children: [
-                  HeroSection(
-                    s: strings,
-                    onWork: () => _scrollTo(_projects),
-                    onContact: () => _scrollTo(_contact),
-                  ),
-                  Section(id: _why, child: WhySection(s: strings)),
-                  Section(id: _skills, child: SkillsSection(s: strings)),
-                  Section(
-                      id: _journey,
-                      child: JourneySection(
-                          s: strings,
-                          onProject: (pr) => context.go(
-                              pathFor(widget.lang, projectSlug: pr.slug)))),
-                  Section(
-                      id: _projects,
-                      child: ProjectsSection(
-                          s: strings,
-                          onProject: (pr) => context.go(
-                              pathFor(widget.lang, projectSlug: pr.slug)))),
-                  Section(
-                    id: _contact,
-                    child: Column(children: [
-                      TestimonialsSection(s: strings),
-                      ContactSection(s: strings),
-                      SiteFooter(s: strings),
-                    ]),
-                  ),
-                ]),
+          body: SafeArea(
+            child: Stack(children: [
+              SelectionArea(
+                child: SingleChildScrollView(
+                  controller: _scroll,
+                  child: Column(children: [
+                    HeroSection(
+                      s: strings,
+                      onWork: () => _scrollTo(_projects),
+                      onContact: () => _scrollTo(_contact),
+                    ),
+                    Section(id: _why, child: WhySection(s: strings)),
+                    Section(id: _skills, child: SkillsSection(s: strings)),
+                    Section(
+                        id: _journey,
+                        child: JourneySection(
+                            s: strings,
+                            onProject: (pr) => context.go(
+                                pathFor(widget.lang, projectSlug: pr.slug)))),
+                    Section(
+                        id: _projects,
+                        child: ProjectsSection(
+                            s: strings,
+                            onProject: (pr) => context.go(
+                                pathFor(widget.lang, projectSlug: pr.slug)))),
+                    Section(
+                      id: _contact,
+                      child: Column(children: [
+                        TestimonialsSection(s: strings),
+                        ContactSection(s: strings),
+                        SiteFooter(s: strings),
+                      ]),
+                    ),
+                  ]),
+                ),
               ),
-            ),
-            Positioned(
-              top: 0,
-              left: 0,
-              right: 0,
-              child: SiteNav(
-                s: strings,
-                items: [
-                  NavItem(strings.t('nav_why'), () => _scrollTo(_why)),
-                  NavItem(strings.t('skills'), () => _scrollTo(_skills)),
-                  NavItem(strings.t('nav_journey'), () => _scrollTo(_journey)),
-                  NavItem(strings.t('projects'), () => _scrollTo(_projects)),
-                  NavItem(strings.t('contact'), () => _scrollTo(_contact)),
-                ],
-                onLogo: () => _scroll.animateTo(0,
-                    duration: const Duration(milliseconds: 600),
-                    curve: Curves.easeInOutCubic),
-                onHire: () => openUrl('mailto:${Site.email}'),
-                onLanguage: (l) => context.go(pathFor(l)),
-                onTheme: () => toggleTheme(context),
+              Positioned(
+                top: 0,
+                left: 0,
+                right: 0,
+                child: SiteNav(
+                  s: strings,
+                  items: [
+                    NavItem(strings.t('nav_why'), () => _scrollTo(_why)),
+                    NavItem(strings.t('skills'), () => _scrollTo(_skills)),
+                    NavItem(
+                        strings.t('nav_journey'), () => _scrollTo(_journey)),
+                    NavItem(strings.t('projects'), () => _scrollTo(_projects)),
+                    NavItem(strings.t('contact'), () => _scrollTo(_contact)),
+                  ],
+                  onLogo: () => _scroll.animateTo(0,
+                      duration: const Duration(milliseconds: 600),
+                      curve: Curves.easeInOutCubic),
+                  onHire: () => openUrl('mailto:${Site.email}'),
+                  onLanguage: (l) => context.go(pathFor(l)),
+                  onTheme: () => toggleTheme(context),
+                ),
               ),
-            ),
-          ]),
+            ]),
+          ),
         );
       }),
     );
